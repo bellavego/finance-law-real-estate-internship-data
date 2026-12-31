@@ -1,0 +1,462 @@
+{
+  "name": "us-finance-law-real-estate-recruiting-data",
+  "title": "US finance, law and real estate recruiting data",
+  "version": "2026-12-30",
+  "created": "2026-12-30T00:00:00Z",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "sources": [
+    {
+      "title": "BellAveGo, summer intern pay report",
+      "path": "https://www.bellavego.com/reports/summer-intern-pay"
+    },
+    {
+      "title": "BellAveGo, summer 2028 internship tracker",
+      "path": "https://www.bellavego.com/summer-2028-tracker"
+    },
+    {
+      "title": "BellAveGo, 1L and 2L summer associate tracker",
+      "path": "https://www.bellavego.com/summer-associate-tracker"
+    },
+    {
+      "title": "BellAveGo, entry-level real estate pay report",
+      "path": "https://www.bellavego.com/reports/entry-level-real-estate-pay"
+    }
+  ],
+  "resources": [
+    {
+      "name": "us-summer-internship-pay-postings",
+      "path": "data/us-summer-internship-pay/postings.csv",
+      "title": "US summer internship pay: finance, law, real estate: one line for each posting",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "posting_id",
+            "description": "Short code made from the posting address. It stays the same in later versions, so versions can be joined.",
+            "type": "string"
+          },
+          {
+            "name": "employer",
+            "description": "Employer named in the posting.",
+            "type": "string"
+          },
+          {
+            "name": "program",
+            "description": "Job title as the employer wrote it.",
+            "type": "string"
+          },
+          {
+            "name": "field",
+            "description": "Finance (real estate included) or Legal.",
+            "type": "string"
+          },
+          {
+            "name": "area",
+            "description": "Type of work, sorted by BellAveGo from the title and the posting.",
+            "type": "string"
+          },
+          {
+            "name": "summer",
+            "description": "Year of the summer. Blank when the posting does not say.",
+            "type": "string"
+          },
+          {
+            "name": "level",
+            "description": "Undergraduate or not stated, MBA or summer associate, graduate student, or law student year. Read from the title.",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "description": "City, or several separated by \"; \". Blank when none is stated.",
+            "type": "string"
+          },
+          {
+            "name": "state",
+            "description": "Two-letter US state code, in the same order without repeats.",
+            "type": "string"
+          },
+          {
+            "name": "pay_low",
+            "description": "Lowest pay stated, in US dollars, for the time in pay_unit.",
+            "type": "number"
+          },
+          {
+            "name": "pay_high",
+            "description": "Highest pay stated. Same as pay_low when one figure is given.",
+            "type": "number"
+          },
+          {
+            "name": "pay_unit",
+            "description": "hour, week, month, half-month (paid twice a month), year, or whole program (one sum for the summer).",
+            "type": "string"
+          },
+          {
+            "name": "yearly_low_usd",
+            "description": "pay_low as a full year: hour x 2,080, week x 52, month x 12, half-month x 24. Blank for whole program. Interns work about 10 weeks, so this is a rate, not what they earn.",
+            "type": "integer"
+          },
+          {
+            "name": "yearly_high_usd",
+            "description": "pay_high as a full year, the same way.",
+            "type": "integer"
+          },
+          {
+            "name": "pay_source",
+            "description": "\"matched in posting text\" = a program found the figure in the text; \"read by hand\" = a person read it on the posting; \"same as one read by hand\" = our daily scan took this figure from the posting and a person read the same figure on another posting of this employer.",
+            "type": "string"
+          },
+          {
+            "name": "posting_url",
+            "description": "The employer's own posting.",
+            "type": "string",
+            "format": "uri"
+          },
+          {
+            "name": "as_of",
+            "description": "Day of this version.",
+            "type": "date"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "summer-2028-finance-internship-dates-postings",
+      "path": "data/summer-2028-finance-internship-dates/postings.csv",
+      "title": "Summer 2028 finance internships: open and close: one line for each posting",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "posting_id",
+            "description": "Short code made from the posting address. It stays the same in later versions, so versions can be joined.",
+            "type": "string"
+          },
+          {
+            "name": "employer",
+            "description": "Employer named in the posting.",
+            "type": "string"
+          },
+          {
+            "name": "program",
+            "description": "Job title as the employer wrote it.",
+            "type": "string"
+          },
+          {
+            "name": "area",
+            "description": "Type of work, sorted by BellAveGo from the title and the posting.",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "description": "City, or several separated by \"; \". Blank when none is stated.",
+            "type": "string"
+          },
+          {
+            "name": "state",
+            "description": "Two-letter US state code, in the same order without repeats.",
+            "type": "string"
+          },
+          {
+            "name": "class_year",
+            "description": "Who it is for: the graduation window the employer states when we found one, otherwise the class that summer normally hires.",
+            "type": "string"
+          },
+          {
+            "name": "first_posted",
+            "description": "Day the employer first published the posting where its site tells us, otherwise the earliest posting date it showed.",
+            "type": "date"
+          },
+          {
+            "name": "closing_date",
+            "description": "Closing date the employer states. Blank = none found. Many programs fill before it.",
+            "type": "date"
+          },
+          {
+            "name": "posting_url",
+            "description": "The employer's own posting.",
+            "type": "string",
+            "format": "uri"
+          },
+          {
+            "name": "as_of",
+            "description": "Day of this version.",
+            "type": "date"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "summer-2028-finance-internship-dates-employers",
+      "path": "data/summer-2028-finance-internship-dates/employers.csv",
+      "title": "Summer 2028 finance internships: open and close: one line for each employer",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "employer",
+            "description": "Employer named in the postings.",
+            "type": "string"
+          },
+          {
+            "name": "areas",
+            "description": "Types of work, separated by \"; \".",
+            "type": "string"
+          },
+          {
+            "name": "postings",
+            "description": "Postings in postings.csv.",
+            "type": "integer"
+          },
+          {
+            "name": "first_posted",
+            "description": "Earliest first_posted among them.",
+            "type": "date"
+          },
+          {
+            "name": "latest_posted",
+            "description": "Latest first_posted among them.",
+            "type": "date"
+          },
+          {
+            "name": "postings_with_closing_date",
+            "description": "How many state a closing date.",
+            "type": "integer"
+          },
+          {
+            "name": "first_closing_date",
+            "description": "Earliest closing date stated.",
+            "type": "date"
+          },
+          {
+            "name": "last_closing_date",
+            "description": "Latest closing date stated.",
+            "type": "date"
+          },
+          {
+            "name": "as_of",
+            "description": "Day of this version.",
+            "type": "date"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "law-1l-2l-summer-jobs-postings",
+      "path": "data/law-1l-2l-summer-jobs/postings.csv",
+      "title": "1L and 2L summer jobs with closing dates: one line for each posting",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "posting_id",
+            "description": "Short code made from the posting address. It stays the same in later versions, so versions can be joined.",
+            "type": "string"
+          },
+          {
+            "name": "employer",
+            "description": "Employer named in the posting.",
+            "type": "string"
+          },
+          {
+            "name": "program",
+            "description": "Job title as the employer wrote it.",
+            "type": "string"
+          },
+          {
+            "name": "student_year",
+            "description": "1L or 2L, by the year the program is named for.",
+            "type": "string"
+          },
+          {
+            "name": "summer",
+            "description": "Year of the summer. Blank when we found none.",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "description": "City, or several separated by \"; \". Blank when none is stated.",
+            "type": "string"
+          },
+          {
+            "name": "state",
+            "description": "Two-letter US state code, in the same order without repeats.",
+            "type": "string"
+          },
+          {
+            "name": "class_year",
+            "description": "Who it is for: the graduation window the employer states when we found one, otherwise the class that summer normally hires.",
+            "type": "string"
+          },
+          {
+            "name": "first_posted",
+            "description": "Day the employer first published the posting where its site tells us, otherwise the earliest posting date it showed.",
+            "type": "date"
+          },
+          {
+            "name": "closing_date",
+            "description": "Closing date the employer states. Blank = none found. Many programs fill before it.",
+            "type": "date"
+          },
+          {
+            "name": "pay_low",
+            "description": "Lowest pay stated, in US dollars, for the time in pay_unit.",
+            "type": "number"
+          },
+          {
+            "name": "pay_high",
+            "description": "Highest pay stated. Same as pay_low when one figure is given.",
+            "type": "number"
+          },
+          {
+            "name": "pay_unit",
+            "description": "hour, week, month, half-month (paid twice a month), year, or whole program (one sum for the summer).",
+            "type": "string"
+          },
+          {
+            "name": "yearly_low_usd",
+            "description": "pay_low as a full year: hour x 2,080, week x 52, month x 12, half-month x 24. Blank for whole program. Interns work about 10 weeks, so this is a rate, not what they earn.",
+            "type": "integer"
+          },
+          {
+            "name": "yearly_high_usd",
+            "description": "pay_high as a full year, the same way.",
+            "type": "integer"
+          },
+          {
+            "name": "posting_url",
+            "description": "The employer's own posting.",
+            "type": "string",
+            "format": "uri"
+          },
+          {
+            "name": "as_of",
+            "description": "Day of this version.",
+            "type": "date"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "us-entry-level-real-estate-pay-postings",
+      "path": "data/us-entry-level-real-estate-pay/postings.csv",
+      "title": "US entry-level real estate pay: one line for each posting",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "posting_id",
+            "description": "Short code made from the posting address. It stays the same in later versions, so versions can be joined.",
+            "type": "string"
+          },
+          {
+            "name": "employer",
+            "description": "Employer named in the posting.",
+            "type": "string"
+          },
+          {
+            "name": "program",
+            "description": "Job title as the employer wrote it.",
+            "type": "string"
+          },
+          {
+            "name": "level",
+            "description": "internship or first job.",
+            "type": "string"
+          },
+          {
+            "name": "summer",
+            "description": "For internships, the year when stated.",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "description": "City, or several separated by \"; \". Blank when none is stated.",
+            "type": "string"
+          },
+          {
+            "name": "state",
+            "description": "Two-letter US state code, in the same order without repeats.",
+            "type": "string"
+          },
+          {
+            "name": "experience_stated",
+            "description": "Years of experience the posting asks for. Blank = it gives no number or we found none.",
+            "type": "string"
+          },
+          {
+            "name": "first_posted",
+            "description": "Day the employer first published the posting where its site tells us, otherwise the earliest posting date it showed.",
+            "type": "date"
+          },
+          {
+            "name": "pay_low",
+            "description": "Lowest pay stated, in US dollars, for the time in pay_unit.",
+            "type": "number"
+          },
+          {
+            "name": "pay_high",
+            "description": "Highest pay stated. Same as pay_low when one figure is given.",
+            "type": "number"
+          },
+          {
+            "name": "pay_unit",
+            "description": "hour, week, month, half-month (paid twice a month), year, or whole program (one sum for the summer).",
+            "type": "string"
+          },
+          {
+            "name": "yearly_low_usd",
+            "description": "pay_low as a full year: hour x 2,080, week x 52, month x 12, half-month x 24. Blank for whole program. Interns work about 10 weeks, so this is a rate, not what they earn.",
+            "type": "integer"
+          },
+          {
+            "name": "yearly_high_usd",
+            "description": "pay_high as a full year, the same way.",
+            "type": "integer"
+          },
+          {
+            "name": "posting_url",
+            "description": "The employer's own posting.",
+            "type": "string",
+            "format": "uri"
+          },
+          {
+            "name": "as_of",
+            "description": "Day of this version.",
+            "type": "date"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}

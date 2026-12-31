@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "US finance, law and real estate recruiting data"
+authors:
+  - name: "BellAveGo"
+    website: "https://www.bellavego.com"
+version: "2026-12-30"
+date-released: "2026-12-30"
+license: CC-BY-4.0
+url: "https://www.bellavego.com"
