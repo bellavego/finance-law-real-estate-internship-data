@@ -2,7 +2,7 @@
 
 Open 1L and 2L summer positions in the United States: law firms, companies, public interest groups and government, with the summer, the closing date and the pay where the employer states them.
 
-389 postings at 102 employers, as of December 30, 2026. 98 state a closing date. Pay is filled in for 86.
+389 postings at 102 employers, as of January 1, 2027. 100 state a closing date. Pay is filled in for 91.
 
 ## Files
 
@@ -32,7 +32,7 @@ Open 1L and 2L summer positions in the United States: law firms, companies, publ
 
 ## Method
 
-BellAveGo, a US job board for finance, law and real estate, reads employers' own career sites once a day. This table takes the postings that are free to read on the site on December 30, 2026. Roles found on another job site, roles whose stated closing date has passed and roles posted in the last 3 days are left out. Pay is copied only as a figure and never estimated. No posting text is included beyond the job title.
+BellAveGo, a US job board for finance, law and real estate, reads employers' own career sites once a day. This table takes the postings that are free to read on the site on January 1, 2027. Roles found on another job site, roles whose stated closing date has passed and roles posted in the last 3 days are left out. Pay is copied only as a figure and never estimated. No posting text is included beyond the job title.
 
 ## Limits
 
@@ -50,4 +50,4 @@ BellAveGo, a US job board for finance, law and real estate, reads employers' own
 
 ## Source
 
-Source: [BellAveGo, 1L and 2L summer associate tracker](https://www.bellavego.com/summer-associate-tracker), as of December 30, 2026.
+Source: [BellAveGo, 1L and 2L summer associate tracker](https://www.bellavego.com/summer-associate-tracker), as of January 1, 2027.

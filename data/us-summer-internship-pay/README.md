@@ -2,23 +2,24 @@
 
 Pay stated by employers in open US summer internship and summer associate postings for 2027 and 2028, one line for each posting, with employer, type of work, city and the unit the employer used.
 
-384 postings at 136 employers, as of December 30, 2026.
+397 postings at 148 employers, as of January 1, 2027.
 
 | Area | Employers | Postings | Median yearly rate |
 | --- | ---: | ---: | ---: |
-| Hedge Funds | 15 | 19 | $192,000 |
-| Law Student Programs | 42 | 100 | $174,500 |
-| Asset Management | 16 | 23 | $132,000 |
-| Sales & Trading | 8 | 13 | $112,200 |
-| Investment Banking | 25 | 126 | $110,000 |
+| Hedge Funds | 14 | 18 | $200,000 |
+| Law Student Programs | 46 | 104 | $174,500 |
+| Asset Management | 17 | 21 | $149,900 |
+| Sales & Trading | 7 | 10 | $114,400 |
+| Investment Banking | 29 | 131 | $110,000 |
 | Private Equity | 7 | 10 | $109,200 |
+| Wealth Management | 6 | 12 | $60,200 |
 | Real Estate | 25 | 62 | $49,900 |
 
 Median across employers, each counted once, at the middle of its range and as a full-year rate. All student levels are together, MBA and PhD included. Groups with fewer than 5 employers are not shown.
 
 ## Files
 
-- [postings.csv](postings.csv): one line for each posting (384 rows)
+- [postings.csv](postings.csv): one line for each posting (397 rows)
 
 ## Columns
 
@@ -44,7 +45,7 @@ Median across employers, each counted once, at the middle of its range and as a 
 
 ## Method
 
-BellAveGo, a US job board for finance, law and real estate, reads employers' own career sites once a day. This table takes the postings that are free to read on the site on December 30, 2026. Roles found on another job site, roles whose stated closing date has passed and roles posted in the last 3 days are left out. Pay is copied only as a figure and never estimated. No posting text is included beyond the job title.
+BellAveGo, a US job board for finance, law and real estate, reads employers' own career sites once a day. This table takes the postings that are free to read on the site on January 1, 2027. Roles found on another job site, roles whose stated closing date has passed and roles posted in the last 3 days are left out. Pay is copied only as a figure and never estimated. No posting text is included beyond the job title.
 
 ## Limits
 
@@ -62,4 +63,4 @@ BellAveGo, a US job board for finance, law and real estate, reads employers' own
 
 ## Source
 
-Source: [BellAveGo, summer intern pay report](https://www.bellavego.com/reports/summer-intern-pay), as of December 30, 2026.
+Source: [BellAveGo, summer intern pay report](https://www.bellavego.com/reports/summer-intern-pay), as of January 1, 2027.

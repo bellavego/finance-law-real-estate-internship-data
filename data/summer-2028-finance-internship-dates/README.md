@@ -2,12 +2,12 @@
 
 When employers posted summer 2028 finance internships in the United States and when they say applications close. One file has a line for each posting, the other a line for each employer.
 
-219 postings at 52 employers, as of December 30, 2026. 66 state a closing date.
+217 postings at 53 employers, as of January 1, 2027. 50 state a closing date.
 
 ## Files
 
-- [postings.csv](postings.csv): one line for each posting (219 rows)
-- [employers.csv](employers.csv): one line for each employer (52 rows)
+- [postings.csv](postings.csv): one line for each posting (217 rows)
+- [employers.csv](employers.csv): one line for each employer (53 rows)
 
 ## Columns in postings.csv
 
@@ -41,7 +41,7 @@ When employers posted summer 2028 finance internships in the United States and w
 
 ## Method
 
-BellAveGo, a US job board for finance, law and real estate, reads employers' own career sites once a day. This table takes the postings that are free to read on the site on December 30, 2026. Roles found on another job site, roles whose stated closing date has passed and roles posted in the last 3 days are left out. Pay is copied only as a figure and never estimated. No posting text is included beyond the job title.
+BellAveGo, a US job board for finance, law and real estate, reads employers' own career sites once a day. This table takes the postings that are free to read on the site on January 1, 2027. Roles found on another job site, roles whose stated closing date has passed and roles posted in the last 3 days are left out. Pay is copied only as a figure and never estimated. No posting text is included beyond the job title.
 
 ## Limits
 
@@ -58,4 +58,4 @@ BellAveGo, a US job board for finance, law and real estate, reads employers' own
 
 ## Source
 
-Source: [BellAveGo, summer 2028 internship tracker](https://www.bellavego.com/summer-2028-tracker), as of December 30, 2026.
+Source: [BellAveGo, summer 2028 internship tracker](https://www.bellavego.com/summer-2028-tracker), as of January 1, 2027.

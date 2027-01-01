@@ -2,18 +2,18 @@
 
 Pay stated by employers in open US real estate internships and first jobs (analyst and associate titles that ask for at most 1 year as a minimum, or give no number), one line for each posting.
 
-122 postings at 43 employers, as of December 30, 2026.
+124 postings at 44 employers, as of January 1, 2027.
 
 | Level | Employers | Postings | Median yearly rate |
 | --- | ---: | ---: | ---: |
-| first job | 17 | 20 | $90,000 |
-| internship | 33 | 102 | $47,800 |
+| first job | 18 | 21 | $90,000 |
+| internship | 33 | 103 | $47,800 |
 
 Median across employers, each counted once, at the middle of its range and as a full-year rate. All student levels are together, MBA and PhD included. Groups with fewer than 5 employers are not shown.
 
 ## Files
 
-- [postings.csv](postings.csv): one line for each posting (122 rows)
+- [postings.csv](postings.csv): one line for each posting (124 rows)
 
 ## Columns
 
@@ -38,7 +38,7 @@ Median across employers, each counted once, at the middle of its range and as a 
 
 ## Method
 
-BellAveGo, a US job board for finance, law and real estate, reads employers' own career sites once a day. This table takes the postings that are free to read on the site on December 30, 2026. Roles found on another job site, roles whose stated closing date has passed and roles posted in the last 3 days are left out. Pay is copied only as a figure and never estimated. No posting text is included beyond the job title.
+BellAveGo, a US job board for finance, law and real estate, reads employers' own career sites once a day. This table takes the postings that are free to read on the site on January 1, 2027. Roles found on another job site, roles whose stated closing date has passed and roles posted in the last 3 days are left out. Pay is copied only as a figure and never estimated. No posting text is included beyond the job title.
 
 ## Limits
 
@@ -56,4 +56,4 @@ BellAveGo, a US job board for finance, law and real estate, reads employers' own
 
 ## Source
 
-Source: [BellAveGo, entry-level real estate pay report](https://www.bellavego.com/reports/entry-level-real-estate-pay), as of December 30, 2026.
+Source: [BellAveGo, entry-level real estate pay report](https://www.bellavego.com/reports/entry-level-real-estate-pay), as of January 1, 2027.
